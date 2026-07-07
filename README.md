@@ -1,4 +1,4 @@
-# Customer Segmentation & CLV Analysis — UK Online Retail
+# Customer Segmentation & CLV Analysis - UK Online Retail Store
 
 ## Overview
 
